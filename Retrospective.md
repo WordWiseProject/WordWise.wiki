@@ -22,6 +22,7 @@ What did not work well for us?
 3. Bad optimise calling API for creating random flashcard for each type of flashcard (fixed).
 4. Can't implement use next button to go to next flash card.
 5. From 1, and 2 some work has to be pushed to next iteration.
+6. Implement caching called word from WORD API has to wait until later when implementing searching for word with WORD API.
 
 What actions can we take to improve our process going forward?
 1. We divide two week iteration to two iterations with one week iteration.
