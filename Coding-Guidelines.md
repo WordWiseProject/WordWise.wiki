@@ -20,5 +20,5 @@ class Example(models.Model):
     example = models.CharField(max_length=255)
     example_of = models.ForeignKey(Definition, on_delete=models.CASCADE)
 ```
-6. Using black, and flake8 with [pre-commit](https://pre-commit.com) for a style checker before pushing code.
+6. Using black, and flake8 with [pre-commit](https://pre-commit.com) for a style checker, and formatter before pushing code.
 * [pre-commit config file](https://github.com/WordWiseProject/WordWise/blob/main/.pre-commit-config.yaml)
