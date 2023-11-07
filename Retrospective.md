@@ -28,3 +28,5 @@ What actions can we take to improve our process going forward?
 1. We divide two week iteration to two iterations with one week iteration.
 2. Writing development plan clearly which features will be implement.
 3. Stop writing vague name like core features, and additional features.
+
+### Week3
