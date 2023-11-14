@@ -58,7 +58,9 @@ What did not work well for us?
 1. Even though we finished making the domain model in the first iteration we were careless and did not put it in the wiki.
 2. Newly added codes are quite messy due to getting features done as fast as possible before the interim demo. They have to be refactored later on.
 3. Implementing the word deck took more time than we thought because we did not add detailed sub-features to it. We only considered what it was supposed to do but did not write it down.
+4. We encountered an error when trying to get an existing word due to two identical words existing at the same time which was not supposed to happen. This happened because we had not configured the model field to be unique.
 
 What actions can we take to improve our process going forward?
 1. When finish writing the document we need to publish it immediately.
 2. Break down big features into sub-features, and document them under the big features.
+3. When finishing writing a model, we will conduct a code review to ensure that the requirements for each field are correct and configured as they are supposed to be.
