@@ -45,3 +45,20 @@ What actions can we take to improve our process going forward?
 1. Seek help for TA when we encounter something that is expected to be quick, but ends up being time-consuming.
 2. Refactor bloated code that is hard to test.
 3. Write a test immediately after defining a function or method.
+
+### Week4
+What worked well for us?
+1. Implemented all planned features.
+2. Implementing test mode, and word deck went smoothly.
+3. Working, and communicating with the team is a lot better than past iterations.
+4. The Interim Demo went smoothly, we showed every feature we planned to show.
+5. Implementing HTMX for a new mode, and using it for adding words to the word deck.
+
+What did not work well for us?
+1. Even though we finished making the domain model in the first iteration we were careless and did not put it in the wiki.
+2. Newly added codes are quite messy due to getting features done as fast as possible before the interim demo. They have to be refactored later on.
+3. Implementing the word deck took more time than we thought because we did not add detailed sub-features to it. We only considered what it was supposed to do but did not write it down.
+
+What actions can we take to improve our process going forward?
+1. When finish writing the document we need to publish it immediately.
+2. Break down big features into sub-features, and document them under the big features.
