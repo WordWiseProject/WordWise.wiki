@@ -1,1 +1,0 @@
-<a href="https://ibb.co/vkQ97tC"><img src="https://i.ibb.co/1TdcDSY/Wordwise-2-2-2.jpg" alt="Wordwise-2-2-2" border="0"></a>
