@@ -9,6 +9,7 @@ Welcome to the WordWise-Documentation wiki!
 * [Presentation Slide](https://www.canva.com/design/DAFwBvlK5Co/Kee-kJz5Xb8mrRWnsZZOHw/view?utm_content=DAFwBvlK5Co&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
 * [Retrospective](https://github.com/WordWiseProject/WordWise/wiki/Retrospective)
 * [Coding Guidelines](https://github.com/WordWiseProject/WordWise/wiki/Coding-Guidelines)
+* [[Domain Model]]
 
 # Iteration Plan
 * [Taskboard](https://github.com/orgs/WordWiseProject/projects/1)
