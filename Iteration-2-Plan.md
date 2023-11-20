@@ -8,7 +8,7 @@ To develop, test, and deploy a fully functional web application that seamlessly 
 2. Implement caching called word, and search from WORD API.
 3. Improve authentication flow.
 4. Implement Flipping flashcards with words from the database.
-5. Implement Collection.
+5. Implement cards Deck.
 6. Write unittest.
 
 
