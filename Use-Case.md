@@ -1,3 +1,6 @@
+### Use Case Diagram
+![image](https://github.com/WordWiseProject/WordWise/assets/103312026/083a6451-8018-48de-8e37-a3e16647aa39)
+### Casual Use Case
 <table>
 <tr>
     <td colspan=2>Log in</td>
