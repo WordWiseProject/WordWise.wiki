@@ -1,6 +1,6 @@
 # Goal(s)
 
-To successfully deploy a polished, well-tested, and efficient application, followed by an iterative process of bug fixing, comprehensive testing, code refactoring, and constructive peer reviews to ensure the application's robustness, performance, and conformity to best practices.
+To enhance user interface and overall user experience by implementing user-profile offering user's personalize, incorporating text-to-speech leading to readability, and polishing documentation providing guidance to the users.
 
 # Major Work
 
