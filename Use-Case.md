@@ -21,9 +21,9 @@
 </tr>
 <tr>
 <td colspan=2>
-1. User clicks on the log in button<br>
-2. System display log in form (Template from  Google)<br>
-3. User clicks email which want to Log in<br>
+1. User clicks on the login button<br>
+2. System display login form (Template from  Google)<br>
+3. User clicks the email which wants to Log in<br>
 4. System connect to Google OAuth<br>
 5. Database confirm<br>
 6. System Display message<br>
@@ -55,17 +55,17 @@
 </tr>
 <tr>
 <td colspan=2>
-1. User clicks log in on the home page <br>
-2. System show user’s WordDeck page<br>
+1. User clicks login on the home page <br>
+2. System shows user’s WordDeck page<br>
 3. User clocks create new WordDeck page<br>
 4. User names a WordDeck page<br>
-5. User clicks create a new WordDeck button<br>
-6. System show empty WordDeck <br>
-7. User clicks add new word<br>
+5. User clicks to create a new WordDeck button<br>
+6. System shows empty WordDeck <br>
+7. User clicks to add new word<br>
 8. System shows a page for adding word<br>
-9. User add Word, and description of that word<br>
-10. User click add new word<br>
-11. System show a WordDeck with one new word<br>
+9. User adds Word, and description of that word<br>
+10. User clicks add new word button<br>
+11. System shows a WordDeck with one new word<br>
 </td>
 <tr>
 </table>
@@ -95,19 +95,19 @@
     </tr>
     <tr>
         <td colspan="2">
-            1. User clicks create a new WordDeck.<br>
+            1. The user clicks to create a new WordDeck.<br>
             2. System shows create a new WordDeck page.<br>
             3. User puts in name and description of WordDeck.<br>
             4. System creates a new WordDeck.<br>
             5. System shows a new empty WordDeck.<br>
-            6. User click add new a new word.<br>
-            7. System shows a page for adding word.<br>
+            6. User clicks to add a new word.<br>
+            7. System shows a page for adding words.<br>
             8. User put in a wanted word.<br>
-            9. System fetch word information from WORDAPI.
-            10. System shows a list of definition of that word.<br>
-            11. User select a wanted definition, and click add.<br>
+            9. System fetches word information from WORDAPI.
+            10. System shows a list of definitions of that word.<br>
+            11. User selects a wanted definition and click add.<br>
             12. System add it to user's WordDeck.<br>
-            13. System shows user's WordDeck with a new added word.<br>
+            13. System shows user's WordDeck with a newly added word.<br>
         </td>
     </tr>
     <tr>
