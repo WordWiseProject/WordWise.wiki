@@ -5,7 +5,6 @@ Welcome to the WordWise-Documentation wiki!
 * [[Requirements]]
 * [[Risks]]
 * [[User Stories]]
-* [[Code Review Manual]]
 * [Presentation Slide](https://www.canva.com/design/DAFwBvlK5Co/Kee-kJz5Xb8mrRWnsZZOHw/view?utm_content=DAFwBvlK5Co&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
 * [Retrospective](https://github.com/WordWiseProject/WordWise/wiki/Retrospective)
 * [Coding Guidelines](https://github.com/WordWiseProject/WordWise/wiki/Coding-Guidelines)
