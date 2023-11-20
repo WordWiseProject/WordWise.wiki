@@ -1,6 +1,6 @@
 # Goal(s)
 
-To elevate the application's functionality and user experience by seamlessly implementing additional features, enhancing the comprehensiveness and clarity of project documentation, and ensuring the reliability and efficiency of new functions through rigorous testing.
+To elevate the application's functionality and user experience by seamlessly implementing additional features and ensuring the reliability and efficiency of new functions through rigorous testing.
 
 # Major Work
 
