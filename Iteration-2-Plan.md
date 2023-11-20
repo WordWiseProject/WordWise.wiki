@@ -20,4 +20,4 @@ To develop, test, and deploy a fully functional web application that seamlessly 
 
 
 # Iteration dates
-24 Oct. - 6 Nov. 2023 (2 weeks)
+24 Oct. - 30 Oct. 2023 (1 week)
