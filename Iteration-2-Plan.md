@@ -5,19 +5,19 @@ To develop, test, and deploy a fully functional web application that seamlessly 
 # Major Work
 
 1. Connect API.
-2. Implement core features (Views, Models, Urls, and Templates).
-3. Testing core functions.
+2. Implement caching called word, and search from WORD API.
+3. Improve authentication flow.
+4. Implement Flipping flashcards with words from the database.
+5. Implement Collection.
+6. Write unittest.
+
 
 # Milestones
-
-1. Successful API Integration:
+1. Successful connection and interaction with the necessary APIs.
     * Confirmation of stable and reliable interaction with external APIs, evidenced by logs and successful data retrieval.
-2. Core Functions Implementation:
+2. Runnable app with working flash-card, and correct structures.
     * Completion and stand-up of all Models, Views, Urls, and Templates, confirmed by a runnable development environment.
-3. Passing All Function Tests:
-    * No critical issues remaining after rounds of testing, with all test cases passed, ensuring the application's readiness for production.
-4. Deployment:
-    * The application is live and accessible to users, with continuous monitoring reports showing stable performance.
+
 
 # Iteration dates
 24 Oct. - 6 Nov. 2023 (2 weeks)
