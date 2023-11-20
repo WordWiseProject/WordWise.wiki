@@ -15,4 +15,4 @@ To elevate the application's functionality and user experience by seamlessly imp
     * New features are fully developed, integrated, and functional within the application, enhancing its overall usability and performance.
 
 # Iteration dates
-7 Nov. - 13  Nov. 2023 (1 week)
+31 Oct. - 6  Nov. 2023 (1 week)
