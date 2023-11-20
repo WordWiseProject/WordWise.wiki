@@ -14,7 +14,7 @@
     <td>User, Google OAuth</td>
 </tr>
 <tr>
-    <td colspan=2>Description User will add a new word to a new collection</td>
+    <td colspan=2>Description User will add a new word to a new WordDeck</td>
 </tr>
 <tr>
     <td colspan=2>Basic Flow</td>
@@ -37,7 +37,7 @@
 
 <table>
 <tr>
-    <td colspan=2>Add a word to new collection</td>
+    <td colspan=2>Add a word to new WordDeck</td>
 </tr>
 <tr>
     <td>User Case ID:</td>
@@ -45,10 +45,10 @@
 </tr>
 </tr>
     <td>Actor</td>
-    <td>User, collection representative</td>
+    <td>User, WordDeck representative</td>
 </tr>
 <tr>
-    <td colspan=2>Description User will add a new word to a new collection</td>
+    <td colspan=2>Description User will add a new word to a new WordDeck </td>
 </tr>
 <tr>
     <td colspan=2>Basic Flow</td>
@@ -56,16 +56,16 @@
 <tr>
 <td colspan=2>
 1. User clicks log in on the home page <br>
-2. System show user’s collection page<br>
-3. User clocks create new collection page<br>
-4. User names a collection page<br>
-5. User clicks create a new collection button<br>
-6. System show empty collection<br>
+2. System show user’s WordDeck page<br>
+3. User clocks create new WordDeck page<br>
+4. User names a WordDeck page<br>
+5. User clicks create a new WordDeck button<br>
+6. System show empty WordDeck <br>
 7. User clicks add new word<br>
 8. System shows a page for adding word<br>
 9. User add Word, and description of that word<br>
 10. User click add new word<br>
-11. System show a collection with one new word<br>
+11. System show a WordDeck with one new word<br>
 </td>
 <tr>
 </table>
@@ -76,7 +76,7 @@
 
 <table>
     <tr>
-        <td colspan="2">Create WordDeck, and add a word to new collection</td>
+        <td colspan="2">Create WordDeck, and add a word to new WordDeck </td>
     </tr>
     <tr>
         <td>Stakeholders</td>
