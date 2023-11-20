@@ -21,4 +21,4 @@ To successfully deploy a polished, well-tested, and efficient application, follo
 
 
 # Iteration dates
-14 Nov. - 20  Nov. 2023 (1 week)
+7 Nov. - 13  Nov. 2023 (1 week)
