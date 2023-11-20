@@ -11,6 +11,7 @@ Welcome to the WordWise-Documentation wiki!
 * [Coding Guidelines](https://github.com/WordWiseProject/WordWise/wiki/Coding-Guidelines)
 * [Domain Class Diagram](https://github.com/WordWiseProject/WordWise/wiki/Domain-Class-Diagram)
 * [[Use Case]]
+* [[Sequence Diagram]]
 
 # Iteration Plan
 * [Taskboard](https://github.com/orgs/WordWiseProject/projects/1)
