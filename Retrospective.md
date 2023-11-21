@@ -64,3 +64,14 @@ What actions can we take to improve our process going forward?
 1. When finish writing the document we need to publish it immediately.
 2. Break down big features into sub-features, and document them under the big features.
 3. When finishing writing a model, we will conduct a code review to ensure that the requirements for each field are correct and configured as they are supposed to be.
+
+### Week4
+What worked well for us?
+1. The application is deployed.
+
+What did not work well for us?
+1. We found out that anyone can delete the word deck.
+2. The new feature we are implementing, adding a definition to favorite, is not compatible with the current code. We will have to rewrite how the flashcard page works.
+
+What actions can we take to improve our process going forward?
+1. Avoid using language that Django does not natively support.
