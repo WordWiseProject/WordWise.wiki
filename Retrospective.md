@@ -75,3 +75,17 @@ What did not work well for us?
 
 What actions can we take to improve our process going forward?
 1. Avoid using language that Django does not natively support.
+
+### Week6
+What worked well for us?
+1. Implementing favorite list went smoothly
+2. Implementing memorize status went smoothly
+3. Implementing user-profile went smoothly
+4. Fixed almost all of reported bugs.
+5. Separate each view into its module.
+
+What did not work well for us?
+1. Code bases are quite bloated now, and somewhat hard to read.
+
+What actions can we take to improve our process going forward?
+1. Start refactoring
