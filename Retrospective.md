@@ -87,6 +87,8 @@ What worked well for us?
 
 What did not work well for us?
 1. Code bases are quite bloated now, and somewhat hard to read.
+2. Shipped unfinished features.
 
 What actions can we take to improve our process going forward?
-1. Start refactoring
+1. Start refactoring.
+2. Take all unfinished features out before shipping.
