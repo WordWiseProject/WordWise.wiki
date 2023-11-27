@@ -83,6 +83,7 @@ What worked well for us?
 3. Implementing user-profile went smoothly
 4. Fixed almost all of reported bugs.
 5. Separate each view into its module.
+6. Fixed overflow of text in test mode due to definition is too long.
 
 What did not work well for us?
 1. Code bases are quite bloated now, and somewhat hard to read.
