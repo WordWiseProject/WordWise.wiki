@@ -5,7 +5,8 @@ Welcome to the WordWise-Documentation wiki!
 * [[Requirements]]
 * [[Risks]]
 * [[User Stories]]
-* [Presentation Slide](https://www.canva.com/design/DAFwBvlK5Co/Kee-kJz5Xb8mrRWnsZZOHw/view?utm_content=DAFwBvlK5Co&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
+* [Presentation Slide(Proposal version)](https://www.canva.com/design/DAFwBvlK5Co/Kee-kJz5Xb8mrRWnsZZOHw/view?utm_content=DAFwBvlK5Co&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
+* [Process Presentation Slide(28/11/66)](https://www.canva.com/design/DAF0nJdzIkc/ZpdCBqqnrqnNwibuf5EhmQ/view?utm_content=DAF0nJdzIkc&utm_campaign=designshare&utm_medium=link&utm_source=editor)
 * [Retrospective](https://github.com/WordWiseProject/WordWise/wiki/Retrospective)
 * [Coding Guidelines](https://github.com/WordWiseProject/WordWise/wiki/Coding-Guidelines)
 * [Domain Class Diagram](https://github.com/WordWiseProject/WordWise/wiki/Domain-Class-Diagram)
