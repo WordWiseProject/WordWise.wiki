@@ -10,6 +10,7 @@ Welcome to the WordWise-Documentation wiki!
 * [Retrospective](https://github.com/WordWiseProject/WordWise/wiki/Retrospective)
 * [Coding Guidelines](https://github.com/WordWiseProject/WordWise/wiki/Coding-Guidelines)
 * [Domain Class Diagram](https://github.com/WordWiseProject/WordWise/wiki/Domain-Class-Diagram)
+* [[Class Diagram]]
 * [[Use Case]]
 * [[Sequence Diagram]]
 
